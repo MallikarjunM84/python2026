@@ -1,0 +1,41 @@
+*{
+    padding: 15px;
+    margin:15px;
+    font-family:'segoe UI','segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+    box-sizing: border;
+
+}
+
+
+body{
+    background:linear-gradient(135deg, #0288D1, #536DFE);
+    height: 50vh;
+    display:flex;
+    justify-content: center;
+    align-items:content;
+}
+
+.container{
+    background-color:  aliceblue;
+    padding: 30px;
+    width: 300px;
+    border-radius: 40px;
+    box-shadow:0 8px 20px rgba(0, 0, 0, .5);
+    text-align: center;
+
+}
+
+
+h1{
+    color:brown;
+    margin-bottom: 35px;
+}
+  input{
+    width:100%;
+    padding: 8px;
+    margin: 10px;
+    border: 1px dotted blueviolet;
+    border-radius: 50px;
+}  
+
+

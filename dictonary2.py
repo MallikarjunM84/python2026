@@ -1,0 +1,10 @@
+d={1:"sunday",2:"monday",3:"tuesday"}
+print(d[1])
+d.pop(3)
+print(d)
+d.popitem()
+print(d)
+print(d.keys())
+print(d.values())
+d.clear()
+print(d)
